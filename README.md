@@ -1,10 +1,12 @@
-<img src="assets/profile-header.svg" width="100%" alt="Charan Neelam, AI engineer working on Python services, retrieval and agent workflows.">
+<img src="assets/profile-header.svg" width="100%" alt="Charan Neelam, AI/ML engineer working on retrieval, LangGraph agents and LLM evaluation in Python.">
 
 I'm an AI/ML engineer at Capital One. I build Python and FastAPI services for retrieval-augmented generation (RAG) and use LangGraph to coordinate agents and their tools. My work includes retrieval over 100,000+ documents and reducing API and inference latency from 450 ms to 180 ms.
 
-In my independent projects below, you can trace an agent’s decisions, inspect the evidence behind an answer, and compare how different prompts perform on the same cases.
+In my independent projects below, you can trace an agent's decisions, inspect the evidence behind an answer, and compare how different prompts perform on the same cases.
 
 [Portfolio](https://charanneelam123-dot.github.io/) · [LinkedIn](https://www.linkedin.com/in/charanneelam/) · [All repositories](https://github.com/charanneelam123-dot?tab=repositories)
+
+**Work with:** Python, FastAPI, LangGraph, Vertex AI, vector search and reranking, Kubernetes, Kafka, PySpark, MLflow
 
 ## Searching 50,000 arXiv abstracts
 
@@ -12,15 +14,19 @@ I compared 14 ways to retrieve a paper from its title. BM25 ranked the source pa
 
 ## Can the model cite its answer?
 
-I compared two prompts on 40 synthetic cases with Llama 3.2. Both answered 35 correctly. When I also required the right citation, the baseline passed 17 cases and the longer prompt passed 10. [Inspect the 80 responses and scoring rules →](https://github.com/charanneelam123-dot/llm-evaluation-mlops/tree/main/docs/real-model-evaluation)
+I compared two prompts on 40 synthetic cases with Llama 3.2. Both answered 35 correctly. When I also required the right citation, the baseline passed 17 cases and the longer prompt passed 10. [Inspect the 80 responses and scoring rules](https://github.com/charanneelam123-dot/llm-evaluation-mlops/tree/main/docs/real-model-evaluation)
 
-## Inside two agent workflows
+## Projects you can open
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/charanneelam123-dot/incident-room"><img src="assets/incident-room.png" width="100%" alt="Incident Room interface for investigating a simulated outage"></a><h3>Incident Room</h3><p>Follow a simulated outage from the first log entry to the operator’s approval. Each finding links back to its evidence.</p><a href="https://github.com/charanneelam123-dot/incident-room">Explore the investigation →</a></td>
-<td width="50%" valign="top"><a href="https://enterprise-agentic-platform-s0cj.onrender.com"><img src="assets/enterprise-agentic-platform.png" width="100%" alt="Enterprise Agentic AI Platform demo interface"></a><h3>Agent workflow platform</h3><p>Run a LangGraph workflow, pause it for review, and see what happens when the same decision arrives twice.</p><a href="https://enterprise-agentic-platform-s0cj.onrender.com">Try the live demo →</a></td>
+<td width="50%" valign="top"><a href="https://github.com/charanneelam123-dot/incident-room"><img src="assets/incident-room.jpg" width="100%" alt="Incident Room interface for investigating a simulated outage"></a><h3>Incident Room</h3><p>Follow a simulated outage from the first log entry to the operator's approval. Each finding links back to its evidence.</p><a href="https://github.com/charanneelam123-dot/incident-room">Explore the investigation</a></td>
+<td width="50%" valign="top"><a href="https://enterprise-agentic-platform-s0cj.onrender.com"><img src="assets/agentic-platform.jpg" width="100%" alt="Enterprise Agentic AI Platform demo interface"></a><h3>Agent workflow platform</h3><p>Run a LangGraph workflow, pause it for review, and see what happens when the same decision arrives twice.</p><a href="https://enterprise-agentic-platform-s0cj.onrender.com">Try the live demo</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://financial-document-intelligence-o3k2.onrender.com"><img src="assets/findoc.jpg" width="100%" alt="Financial document search showing retrieved passages next to the answer"></a><h3>Financial document search</h3><p>Pick a company and year, ask a question, and check the source passage behind the answer.</p><a href="https://financial-document-intelligence-o3k2.onrender.com">Try the live demo</a></td>
+<td width="50%" valign="top"><a href="https://realtime-fraud-detection-iosi.onrender.com"><img src="assets/fraud.jpg" width="100%" alt="Fraud scoring screen for a synthetic transaction"></a><h3>Fraud scoring</h3><p>Score a synthetic payment with XGBoost trained on a time-ordered split, with the threshold picked by F2.</p><a href="https://realtime-fraud-detection-iosi.onrender.com">Try the live demo</a></td>
 </tr>
 </table>
 
-[Financial document search](https://github.com/charanneelam123-dot/financial-document-intelligence) · [Agreement comparison](https://github.com/charanneelam123-dot/what-changed) · [Fraud scoring](https://github.com/charanneelam123-dot/realtime-fraud-detection)
+Also: [Agreement comparison](https://github.com/charanneelam123-dot/what-changed) · [LLM evaluation and MLOps](https://github.com/charanneelam123-dot/llm-evaluation-mlops) · [Data pipelines](https://github.com/charanneelam123-dot?tab=repositories)
