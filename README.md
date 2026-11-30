@@ -6,6 +6,10 @@ In my independent projects below, you can trace an agent’s decisions, inspect 
 
 [Portfolio](https://charanneelam123-dot.github.io/) · [LinkedIn](https://www.linkedin.com/in/charanneelam/) · [All repositories](https://github.com/charanneelam123-dot?tab=repositories)
 
+## Searching 50,000 arXiv abstracts
+
+I compared 14 ways to retrieve a paper from its title. BM25 ranked the source paper in the top ten for 240 of 256 titles, with 6.32 ms p95 latency on my laptop. [Leaderboard, per-query rankings and reproduction](https://github.com/charanneelam123-dot/genai-eval-lab/blob/main/arxiv-retrieval/REPORT.md)
+
 ## Can the model cite its answer?
 
 I compared two prompts on 40 synthetic cases with Llama 3.2. Both answered 35 correctly. When I also required the right citation, the baseline passed 17 cases and the longer prompt passed 10. [Inspect the 80 responses and scoring rules →](https://github.com/charanneelam123-dot/llm-evaluation-mlops/tree/main/docs/real-model-evaluation)
