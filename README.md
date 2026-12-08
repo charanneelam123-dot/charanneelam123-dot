@@ -1,22 +1,34 @@
 <img src="assets/profile-header.svg" width="100%" alt="Charan Neelam, AI/ML engineer working on retrieval, LangGraph agents and LLM evaluation in Python.">
 
-I'm an AI/ML engineer at Capital One. I build Python and FastAPI services for retrieval-augmented generation (RAG) and use LangGraph to coordinate agents and their tools. My work includes retrieval over 100,000+ documents and reducing API and inference latency from 450 ms to 180 ms.
 
-In my independent projects below, you can trace an agent's decisions, inspect the evidence behind an answer, and compare how different prompts perform on the same cases.
+## AI Engineer | Generative AI, Agentic Systems & Python
+
+I'm an AI/ML engineer at Capital One, focused on generative AI, agentic systems, retrieval-augmented generation, and LLM evaluation. I build Python and FastAPI services for retrieval-augmented generation (RAG) and use LangGraph to coordinate agents and their tools. My work includes retrieval over 100,000+ documents and reducing API and inference latency from 450 ms to 180 ms.
+
+
+In my independent projects below, you can trace an agent's decisions, inspect the evidence behind an answer, and compare how different prompts perform on the same cases. I evaluate retrieval quality, answer correctness, citations, latency, and token usage. The application demos use synthetic or fictional data; the arXiv benchmark uses public paper abstracts.
+
 
 [Portfolio](https://charanneelam123-dot.github.io/) · [LinkedIn](https://www.linkedin.com/in/charanneelam/) · [All repositories](https://github.com/charanneelam123-dot?tab=repositories)
 
-**Work with:** Python, FastAPI, LangGraph, Vertex AI, vector search and reranking, Kubernetes, Kafka, PySpark, MLflow
+
+**Work with:** Python, FastAPI, LangGraph, Google Vertex AI, tool calling, state management, validation, embeddings, vector search, metadata filtering, reranking, Kubernetes, Kafka, PySpark, MLflow
+
 
 ## Searching 50,000 arXiv abstracts
 
+
 I compared 14 ways to retrieve a paper from its title. BM25 ranked the source paper in the top ten for 240 of 256 titles, with 6.32 ms p95 latency on my laptop. [Leaderboard, per-query rankings and reproduction](https://github.com/charanneelam123-dot/genai-eval-lab/blob/main/arxiv-retrieval/REPORT.md)
+
 
 ## Can the model cite its answer?
 
+
 I compared two prompts on 40 synthetic cases with Llama 3.2. Both answered 35 correctly. When I also required the right citation, the baseline passed 17 cases and the longer prompt passed 10. [Inspect the 80 responses and scoring rules](https://github.com/charanneelam123-dot/llm-evaluation-mlops/tree/main/docs/real-model-evaluation)
 
+
 ## Projects you can open
+
 
 <table>
 <tr>
@@ -29,4 +41,6 @@ I compared two prompts on 40 synthetic cases with Llama 3.2. Both answered 35 co
 </tr>
 </table>
 
+
 Also: [Agreement comparison](https://github.com/charanneelam123-dot/what-changed) · [LLM evaluation and MLOps](https://github.com/charanneelam123-dot/llm-evaluation-mlops) · [Data pipelines](https://github.com/charanneelam123-dot?tab=repositories)
+
