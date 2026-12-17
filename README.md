@@ -1,7 +1,7 @@
 <img src="assets/profile-header.svg" width="100%" alt="Charan Neelam, AI/ML engineer working on retrieval, LangGraph agents and LLM evaluation in Python.">
 
 
-## AI Engineer | Generative AI, Agentic Systems & Python
+## AI/ML Engineer at Capital One | Generative AI, Agentic Systems & Python
 
 I'm an AI/ML engineer at Capital One, focused on generative AI, agentic systems, retrieval-augmented generation, and LLM evaluation. I build Python and FastAPI services for retrieval-augmented generation (RAG) and use LangGraph to coordinate agents and their tools. My work includes retrieval over 100,000+ documents and reducing API and inference latency from 450 ms to 180 ms.
 
@@ -25,6 +25,12 @@ I compared 14 ways to retrieve a paper from its title. BM25 ranked the source pa
 
 
 I compared two prompts on 40 synthetic cases with Llama 3.2. Both answered 35 correctly. When I also required the right citation, the baseline passed 17 cases and the longer prompt passed 10. [Inspect the 80 responses and scoring rules](https://github.com/charanneelam123-dot/llm-evaluation-mlops/tree/main/docs/real-model-evaluation)
+
+
+## Can a small model fix Python bugs?
+
+
+I gave Llama 3.2 ten broken Python functions. Writing a fix from scratch, it fixed 0 of 10. Ranking a menu of candidate edits, it fixed 6 of 10, and adding a search step brought it to 8 of 10. Every accepted patch also passes 20 extra tests the model never saw. [Try AgentLab in your browser](https://charanneelam123-dot.github.io/agentlab/) · [Code and results](https://github.com/charanneelam123-dot/agentlab)
 
 
 ## Projects you can open
