@@ -3,10 +3,10 @@
 
 ## AI/ML Engineer at Capital One | Generative AI, Agentic Systems & Python
 
-I'm an AI/ML engineer at Capital One, focused on generative AI, agentic systems, retrieval-augmented generation, and LLM evaluation. I build Python and FastAPI services for retrieval-augmented generation (RAG) and use LangGraph to coordinate agents and their tools. My work includes retrieval over 100,000+ documents and reducing API and inference latency from 450 ms to 180 ms.
+I build retrieval services with Python and FastAPI and use LangGraph to coordinate tool calls. My main question is how to tell when an agent has actually solved the task.
 
 
-In my independent projects below, you can trace an agent's decisions, inspect the evidence behind an answer, and compare how different prompts perform on the same cases. I evaluate retrieval quality, answer correctness, citations, latency, and token usage. The application demos use synthetic or fictional data; the arXiv benchmark uses public paper abstracts.
+In my own projects, you can replay a code repair, check a citation against a filing, or compare retrieval methods on public paper abstracts.
 
 
 [Portfolio](https://charanneelam123-dot.github.io/) · [LinkedIn](https://www.linkedin.com/in/charanneelam/) · [All repositories](https://github.com/charanneelam123-dot?tab=repositories)
@@ -31,6 +31,8 @@ I compared two prompts on 40 synthetic cases with Llama 3.2. Both answered 35 co
 
 
 I gave Llama 3.2 ten broken Python functions. Writing a fix from scratch, it fixed 0 of 10. Ranking a menu of candidate edits, it fixed 6 of 10, and adding a search step brought it to 8 of 10. Every accepted patch also passes 20 extra tests the model never saw. [Try AgentLab in your browser](https://charanneelam123-dot.github.io/agentlab/) · [Code and results](https://github.com/charanneelam123-dot/agentlab)
+
+[What went wrong on five BugsInPy functions](https://github.com/charanneelam123-dot/agentlab/blob/main/FIELD_NOTES.md) · In a separate experiment, Qwen repeated the same unchanged line three times on a Git command bug. I kept every attempt so you can replay the failures alongside the upstream fixes.
 
 
 ## Projects you can open
