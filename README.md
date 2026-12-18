@@ -1,7 +1,7 @@
 <img src="assets/profile-header.svg" width="100%" alt="Charan Neelam, AI/ML engineer working on retrieval, LangGraph agents and LLM evaluation in Python.">
 
 
-## AI/ML Engineer at Capital One | Generative AI, Agentic Systems & Python
+## AI/ML Engineer at Capital One | Generative AI | Agentic AI | RAG | Vertex AI | LLM Evaluation | Python
 
 I build retrieval services with Python and FastAPI and use LangGraph to coordinate tool calls. My main question is how to tell when an agent has actually solved the task.
 
