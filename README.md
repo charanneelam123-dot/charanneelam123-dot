@@ -13,7 +13,7 @@ I build retrieval services with Python and FastAPI and use LangGraph to coordina
 
 I built a Python repair agent that has to reproduce a bug before it can suggest a fix. LangGraph coordinates the investigation, Ollama proposes edits, and Docker runs pytest on both versions. I review the diff before a draft PR can open.
 
-I also gave two local models the faulty lines from 105 historical bugs across 17 projects. Qwen reproduced the maintainer's syntax tree twice. Llama never did. You can inspect all 210 attempts, including the edits that looked plausible but changed the wrong thing.
+I gave Qwen and Llama the faulty lines from 105 historical bugs across 17 projects. Qwen matched 2 maintainer fixes on the first run, 6 with regression tests and retries, and 9 with additional rules. The tradeoff was speed. Median response time went from 2.75 to 6.11 seconds. [Compare both models and inspect every prediction](https://charanneelam123-dot.github.io/RepoPilot/#results).
 
 [Try a browser repair](https://charanneelam123-dot.github.io/RepoPilot/) · [Watch 25 seconds](https://charanneelam123-dot.github.io/RepoPilot/walkthrough.mp4) · [Inspect the benchmark](https://github.com/charanneelam123-dot/RepoPilot/blob/main/BENCHMARK.md)
 
