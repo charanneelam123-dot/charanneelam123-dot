@@ -6,11 +6,16 @@
 I build retrieval services with Python and FastAPI and use LangGraph to coordinate tool calls. My main question is how to tell when an agent has actually solved the task.
 
 
-In my own projects, you can replay a code repair, check a citation against a filing, or compare retrieval methods on public paper abstracts.
-
-
 [Portfolio](https://charanneelam123-dot.github.io/) · [LinkedIn](https://www.linkedin.com/in/charanneelam/) · [All repositories](https://github.com/charanneelam123-dot?tab=repositories)
 
+
+## [RepoPilot](https://github.com/charanneelam123-dot/RepoPilot) · My flagship project
+
+I built a Python repair agent that has to reproduce a bug before it can suggest a fix. LangGraph coordinates the investigation, Ollama proposes edits, and Docker runs pytest on both versions. I review the diff before a draft PR can open.
+
+I also gave two local models the faulty lines from 105 historical bugs across 17 projects. Qwen reproduced the maintainer's syntax tree twice. Llama never did. You can inspect all 210 attempts, including the edits that looked plausible but changed the wrong thing.
+
+[Try a browser repair](https://charanneelam123-dot.github.io/RepoPilot/) · [Watch 25 seconds](https://charanneelam123-dot.github.io/RepoPilot/walkthrough.mp4) · [Inspect the benchmark](https://github.com/charanneelam123-dot/RepoPilot/blob/main/BENCHMARK.md)
 
 **Work with:** Python, FastAPI, LangGraph, Google Vertex AI, tool calling, state management, validation, embeddings, vector search, metadata filtering, reranking, Kubernetes, Kafka, PySpark, MLflow
 
