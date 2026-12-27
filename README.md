@@ -1,12 +1,16 @@
 <img src="assets/profile-header.svg" width="100%" alt="Charan Neelam, AI/ML engineer working on retrieval, LangGraph agents and LLM evaluation in Python.">
 
-<p align="center"><a href="https://charanneelam123-dot.github.io/"><img src="assets/portfolio.svg" width="27%" alt="Portfolio"></a> &nbsp; <a href="https://www.linkedin.com/in/charanneelam/"><img src="assets/linkedin.svg" width="27%" alt="LinkedIn"></a> &nbsp; <a href="https://charanneelam123-dot.github.io/RepoPilot/#results"><img src="assets/results.svg" width="27%" alt="Benchmark"></a></p>
+<p align="center"><a href="https://charanneelam123-dot.github.io/"><img src="assets/portfolio.svg" width="32%" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/charanneelam/"><img src="assets/linkedin.svg" width="32%" alt="LinkedIn"></a> <a href="https://charanneelam123-dot.github.io/RepoPilot/#results"><img src="assets/results.svg" width="32%" alt="Benchmark"></a></p>
 
-<h2 align="center">About me</h2>
+I build search services in Python and agents that use tools. My favorite part of a project is designing the test that catches a convincing but wrong answer.
 
-I’m an AI/ML engineer at Capital One. I build search services in Python and agents that use tools. My favorite part of a project is designing the test that catches a convincing but wrong answer.
+M.S. in Computer Science, University of South Dakota · Open to US roles
 
-**Open to AI engineering roles in the US** · M.S. in Computer Science, University of South Dakota
+<h2 align="center">Featured projects</h2>
+
+<p align="center"><a href="https://github.com/charanneelam123-dot/RepoPilot"><img width="49%" src="assets/card-0.svg" alt="RepoPilot · 101 of 105 repairs verified"></a> <a href="https://github.com/charanneelam123-dot/filing-graph"><img width="49%" src="assets/card-1.svg" alt="Filing Graph · 300 questions on SEC filings"></a></p>
+<p align="center"><a href="https://github.com/charanneelam123-dot/agentlab"><img width="49%" src="assets/card-2.svg" alt="AgentLab · Rank and test Python patches"></a> <a href="https://github.com/charanneelam123-dot/genai-eval-lab"><img width="49%" src="assets/card-3.svg" alt="GenAI Eval Lab · Search 50,000 arXiv abstracts"></a></p>
+<p align="center"><a href="https://github.com/charanneelam123-dot/enterprise-agentic-platform"><img width="49%" src="assets/card-4.svg" alt="Agentic Platform · Review a workflow before it acts"></a> <a href="https://github.com/charanneelam123-dot/financial-document-intelligence"><img width="49%" src="assets/card-5.svg" alt="Financial Document AI · Trace answers to source filings"></a></p>
 
 <h2 align="center">RepoPilot · Can an agent fix a real bug?</h2>
 
@@ -18,20 +22,9 @@ The first three rounds verified 80 fixes. After model retries and manual work on
 
 <p align="center"><a href="https://charanneelam123-dot.github.io/RepoPilot/walkthrough.mp4">Watch the walkthrough</a> · <a href="https://github.com/charanneelam123-dot/RepoPilot/blob/main/CASE_STUDY.md">Inspect one fix</a> · <a href="https://github.com/charanneelam123-dot/RepoPilot/blob/main/BENCHMARK.md">Read the report</a> · <a href="https://charanneelam123-dot.github.io/RepoPilot/desk.html#results">Compare the earlier models</a></p>
 
-<h2 align="center">Featured projects</h2>
-
-| Project | What you can explore | Tools |
-| --- | --- | --- |
-| [RepoPilot](https://github.com/charanneelam123-dot/RepoPilot) | Follow a bug from a failing test to a patch ready for review. | LangGraph, MCP, Docker |
-| [Filing Graph](https://github.com/charanneelam123-dot/filing-graph) | Compare graph and vector search on 300 questions about 200 SEC filings. | Python, GraphRAG |
-| [AgentLab](https://github.com/charanneelam123-dot/agentlab) | [Try a repair](https://charanneelam123-dot.github.io/agentlab/) and see why ranking edits helped a small model. | Ollama, Llama 3.2 |
-| [GenAI Eval Lab](https://github.com/charanneelam123-dot/genai-eval-lab) | Compare 14 search configurations on 50,000 arXiv abstracts. | BM25, embeddings |
-| [Enterprise Agentic Platform](https://github.com/charanneelam123-dot/enterprise-agentic-platform) | See how a workflow handles a repeated approval. | LangGraph, FastAPI |
-| [Financial Document Intelligence](https://github.com/charanneelam123-dot/financial-document-intelligence) | Trace an answer back to a passage in a filing. | RAG, vector search |
-
 <h2 align="center">Tools I use</h2>
 
-<p align="center"><code>Python</code> <code>FastAPI</code> <code>LangGraph</code> <code>Vertex AI</code> <code>MCP</code> <code>pytest</code><br><br><code>Docker</code> <code>Kubernetes</code> <code>Kafka</code> <code>PySpark</code> <code>MLflow</code></p>
+<img width="100%" src="assets/tools.svg" alt="Python, FastAPI, LangGraph, MCP, Vertex AI, Docker, Kubernetes, Kafka, PySpark, pytest and MLflow">
 
 <details>
 <summary><strong>Three experiments and what I learned</strong></summary>
