@@ -26,9 +26,11 @@ Across 12 Python projects, the first three rounds verified 80 fixes. After model
 - [GenAI Eval Lab](https://github.com/charanneelam123-dot/genai-eval-lab/blob/main/arxiv-retrieval/REPORT.md) · I compared 14 ways to search 50,000 research abstracts. Plain BM25 put the right paper in the top ten for 240 of 256 title searches.
 
 <details>
-<summary><strong>More project screenshots and case studies</strong></summary>
+<summary>More projects</summary>
 
-<
+- [Enterprise Agentic Platform](https://github.com/charanneelam123-dot/enterprise-agentic-platform) · How a workflow handles duplicate approvals.
+- [Financial Document Intelligence](https://github.com/charanneelam123-dot/financial-document-intelligence) · Tracing an answer back to a passage in a filing.
+- [Incident Room](https://github.com/charanneelam123-dot/incident-room) · Investigating a simulated outage from its logs.
+- [LLM evaluation](https://github.com/charanneelam123-dot/llm-evaluation-mlops/tree/main/docs/real-model-evaluation) · Why a longer prompt produced fewer correct citations.
+
 </details>
-
-<p align="center"><a href="https://github.com/charanneelam123-dot?tab=repositories">Browse all repositories ↗</a></p>
