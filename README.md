@@ -1,6 +1,6 @@
 <img src="assets/profile-header.svg" width="100%" alt="Charan Neelam, AI/ML engineer working on retrieval, LangGraph agents and LLM evaluation in Python.">
 
-<p align="center"><a href="https://charanneelam123-dot.github.io/"><img src="assets/portfolio.svg" width="27%" alt="Portfolio"></a> &nbsp; <a href="https://www.linkedin.com/in/charanneelam/"><img src="assets/linkedin.svg" width="27%" alt="LinkedIn"></a> &nbsp; <a href="https://charanneelam123-dot.github.io/RepoPilot/#final-results"><img src="assets/results.svg" width="27%" alt="Benchmark"></a></p>
+<p align="center"><a href="https://charanneelam123-dot.github.io/"><img src="assets/portfolio.svg" width="27%" alt="Portfolio"></a> &nbsp; <a href="https://www.linkedin.com/in/charanneelam/"><img src="assets/linkedin.svg" width="27%" alt="LinkedIn"></a> &nbsp; <a href="https://charanneelam123-dot.github.io/RepoPilot/#results"><img src="assets/results.svg" width="27%" alt="Benchmark"></a></p>
 
 <h2 align="center">About me</h2>
 
@@ -10,17 +10,13 @@ I’m an AI/ML engineer at Capital One. I build search services in Python and ag
 
 <h2 align="center">RepoPilot · Can an agent fix a real bug?</h2>
 
-<table><tr>
-<td align="center" width="33%"><strong>101 / 105</strong><br>verified repairs</td>
-<td align="center" width="33%"><strong>12</strong><br>Python projects</td>
-<td align="center" width="33%"><strong>215</strong><br>matched test IDs</td>
-</tr></table>
+[![101 of 105 verified repairs across 12 projects. Two import recoveries and two already passing originals received no credit.](assets/replay.svg)](https://charanneelam123-dot.github.io/RepoPilot/#results)
 
 [RepoPilot](https://github.com/charanneelam123-dot/RepoPilot) finds the relevant files and writes a patch. I count a repair only when the same tests fail on the original code and pass on both the agent’s patch and the maintainer’s fix.
 
 The first three rounds verified 80 fixes. After model retries and manual work on the test environments, the [full replay](https://github.com/charanneelam123-dot/RepoPilot/actions/runs/51064166750) reached **96.2%**. Four cases stayed in the total. Two already passed, and two failed before the tests could run.
 
-<p align="center"><a href="https://charanneelam123-dot.github.io/RepoPilot/walkthrough.mp4">Watch the walkthrough</a> · <a href="https://github.com/charanneelam123-dot/RepoPilot/blob/main/BENCHMARK.md">Read the report</a> · <a href="https://charanneelam123-dot.github.io/RepoPilot/#results">Compare the earlier models</a></p>
+<p align="center"><a href="https://charanneelam123-dot.github.io/RepoPilot/walkthrough.mp4">Watch the walkthrough</a> · <a href="https://github.com/charanneelam123-dot/RepoPilot/blob/main/CASE_STUDY.md">Inspect one fix</a> · <a href="https://github.com/charanneelam123-dot/RepoPilot/blob/main/BENCHMARK.md">Read the report</a> · <a href="https://charanneelam123-dot.github.io/RepoPilot/desk.html#results">Compare the earlier models</a></p>
 
 <h2 align="center">Featured projects</h2>
 
