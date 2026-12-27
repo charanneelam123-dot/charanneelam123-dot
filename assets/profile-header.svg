@@ -1,34 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 236" width="1000" height="236" role="img" aria-label="Charan Neelam. AI/ML engineer at Capital One. Retrieval, LangGraph agents and LLM evaluation in Python.">
-<rect width="1000" height="236" rx="14" fill="#f4f5f6"/>
-<rect x="0.5" y="0.5" width="999" height="235" rx="13.5" fill="none" stroke="#dfe3e6"/>
-<style>
-  .net { animation: drift 8s ease-in-out infinite; }
-  .tok { animation: travel 4.8s ease-in-out infinite; }
-  .ring { animation: ping 2.4s cubic-bezier(0,0,.2,1) infinite; transform-origin: 891px 118px; }
-  @keyframes drift { 0%,100% { transform: translateY(3px); } 50% { transform: translateY(-5px); } }
-  @keyframes travel { 0% { transform: translateX(0); opacity: 0; } 12%,82% { opacity: 1; } 100% { transform: translateX(173px); opacity: 0; } }
-  @keyframes ping { 0% { transform: scale(1); opacity: .5; } 80%,100% { transform: scale(2.2); opacity: 0; } }
-  @media (prefers-reduced-motion: reduce) { .net, .tok, .ring { animation: none; } .tok, .ring { opacity: 0; } }
-</style>
-<g class="net">
-  <g fill="none" stroke="#a9c3c8" stroke-width="2">
-    <path d="M658 118h60l46-54h72l55 54h68M718 118l46 54h72l55-54"/>
-    <path d="M718 118h173" stroke-dasharray="3 8"/>
-  </g>
-  <circle class="ring" cx="891" cy="118" r="9" fill="none" stroke="#68b2a0" stroke-width="2"/>
-  <g fill="#f4f5f6" stroke="#2c6975" stroke-width="3">
-    <circle cx="658" cy="118" r="6"/><circle cx="718" cy="118" r="9"/>
-    <circle cx="764" cy="64" r="6"/><circle cx="836" cy="64" r="6"/>
-    <circle cx="764" cy="172" r="6"/><circle cx="836" cy="172" r="6"/>
-    <circle cx="891" cy="118" r="9"/>
-  </g>
-  <circle cx="959" cy="118" r="6" fill="#68b2a0"/>
-  <circle class="tok" cx="718" cy="118" r="4" fill="#2c6975"/>
-  <text x="655" y="210" fill="#6b7280" font-size="13" font-family="Arial,sans-serif">retrieve · plan · tools · review · act</text>
-</g>
-<text x="44" y="62" fill="#2c6975" font-size="16" font-family="Arial,sans-serif" font-weight="700" letter-spacing="4">AI / ML ENGINEER</text>
-<text x="40" y="132" fill="#0b0c0e" font-size="64" font-family="Arial,sans-serif" font-weight="700" letter-spacing="-1.5">Charan Neelam</text>
-<text x="44" y="176" fill="#4b5563" font-size="22" font-family="Arial,sans-serif">Retrieval, LangGraph agents and LLM evaluation in Python</text>
-<circle cx="50" cy="204" r="5" fill="#68b2a0"/>
-<text x="64" y="209" fill="#4b5563" font-size="15" font-family="Arial,sans-serif">Open to AI engineer roles</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 298" width="1100" height="298">
+<title>Charan Neelam • AI/ML Engineer</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#070e20"/><stop offset="1" stop-color="#102f60"/></linearGradient>
+<linearGradient id="blue"><stop stop-color="#245bff"/><stop offset=".6" stop-color="#47a7ff"/><stop offset="1" stop-color="#59ecd9"/></linearGradient>
+<style>text{font-family:Arial,sans-serif;fill:white}.mono{font-family:monospace;fill:#88dfff;letter-spacing:3px}@media(prefers-reduced-motion:no-preference){.flow{animation:pulse 7s linear infinite}@keyframes pulse{to{stroke-dashoffset:-1100}}}</style>
+</defs>
+<rect width="1100" height="298" rx="22" fill="url(#bg)"/>
+<path d="M0 245 C260 171 386 339 597 229 S834 18 1100 135" fill="none" stroke="url(#blue)" stroke-opacity=".48" stroke-width="1.4"/>
+<path d="M0 247 C260 177 386 335 597 230 S834 27 1100 132" fill="none" stroke="url(#blue)" stroke-opacity=".48" stroke-width="1.4"/>
+<path d="M0 249 C260 183 386 331 597 231 S834 36 1100 129" fill="none" stroke="url(#blue)" stroke-opacity=".48" stroke-width="1.4"/>
+<path class="flow" d="M0 249 C260 183 386 331 597 231 S834 36 1100 129" fill="none" stroke="#bcffff" stroke-width="3" stroke-dasharray="32 1068" stroke-dashoffset="90"/>
+<path d="M0 251 C260 189 386 327 597 232 S834 45 1100 126" fill="none" stroke="url(#blue)" stroke-opacity=".48" stroke-width="1.4"/>
+<path d="M0 253 C260 195 386 323 597 233 S834 54 1100 123" fill="none" stroke="url(#blue)" stroke-opacity=".48" stroke-width="1.4"/>
+<path d="M0 255 C260 201 386 319 597 234 S834 63 1100 120" fill="none" stroke="url(#blue)" stroke-opacity=".48" stroke-width="1.4"/>
+<path d="M0 257 C260 207 386 315 597 235 S834 72 1100 117" fill="none" stroke="url(#blue)" stroke-opacity=".48" stroke-width="1.4"/>
+<path d="M0 259 C260 213 386 311 597 236 S834 81 1100 114" fill="none" stroke="url(#blue)" stroke-opacity=".48" stroke-width="1.4"/>
+<path d="M0 261 C260 219 386 307 597 237 S834 90 1100 111" fill="none" stroke="url(#blue)" stroke-opacity=".48" stroke-width="1.4"/>
+<path d="M0 263 C260 225 386 303 597 238 S834 99 1100 108" fill="none" stroke="url(#blue)" stroke-opacity=".48" stroke-width="1.4"/>
+<path d="M0 265 C260 231 386 299 597 239 S834 108 1100 105" fill="none" stroke="url(#blue)" stroke-opacity=".48" stroke-width="1.4"/>
+<path class="flow" d="M0 265 C260 231 386 299 597 239 S834 108 1100 105" fill="none" stroke="#bcffff" stroke-width="3" stroke-dasharray="32 1068" stroke-dashoffset="450"/>
+<path d="M0 267 C260 237 386 295 597 240 S834 117 1100 102" fill="none" stroke="url(#blue)" stroke-opacity=".48" stroke-width="1.4"/>
+<path d="M0 269 C260 243 386 291 597 241 S834 126 1100 99" fill="none" stroke="url(#blue)" stroke-opacity=".48" stroke-width="1.4"/>
+<path d="M0 271 C260 249 386 287 597 242 S834 135 1100 96" fill="none" stroke="url(#blue)" stroke-opacity=".48" stroke-width="1.4"/>
+<path d="M0 273 C260 255 386 283 597 243 S834 144 1100 93" fill="none" stroke="url(#blue)" stroke-opacity=".48" stroke-width="1.4"/>
+<path d="M0 275 C260 261 386 279 597 244 S834 153 1100 90" fill="none" stroke="url(#blue)" stroke-opacity=".48" stroke-width="1.4"/>
+<path d="M0 277 C260 267 386 275 597 245 S834 162 1100 87" fill="none" stroke="url(#blue)" stroke-opacity=".48" stroke-width="1.4"/>
+<path d="M0 279 C260 273 386 271 597 246 S834 171 1100 84" fill="none" stroke="url(#blue)" stroke-opacity=".48" stroke-width="1.4"/>
+<path d="M0 281 C260 279 386 267 597 247 S834 180 1100 81" fill="none" stroke="url(#blue)" stroke-opacity=".48" stroke-width="1.4"/>
+<path d="M0 283 C260 285 386 263 597 248 S834 189 1100 78" fill="none" stroke="url(#blue)" stroke-opacity=".48" stroke-width="1.4"/>
+<path d="M0 285 C260 291 386 259 597 249 S834 198 1100 75" fill="none" stroke="url(#blue)" stroke-opacity=".48" stroke-width="1.4"/>
+<path d="M0 287 C260 297 386 255 597 250 S834 207 1100 72" fill="none" stroke="url(#blue)" stroke-opacity=".48" stroke-width="1.4"/>
+<path class="flow" d="M0 287 C260 297 386 255 597 250 S834 207 1100 72" fill="none" stroke="#bcffff" stroke-width="3" stroke-dasharray="32 1068" stroke-dashoffset="945"/>
+<path d="M0 289 C260 303 386 251 597 251 S834 216 1100 69" fill="none" stroke="url(#blue)" stroke-opacity=".48" stroke-width="1.4"/>
+<path d="M0 291 C260 309 386 247 597 252 S834 225 1100 66" fill="none" stroke="url(#blue)" stroke-opacity=".48" stroke-width="1.4"/>
+<path d="M0 293 C260 315 386 243 597 253 S834 234 1100 63" fill="none" stroke="url(#blue)" stroke-opacity=".48" stroke-width="1.4"/>
+<path d="M0 295 C260 321 386 239 597 254 S834 243 1100 60" fill="none" stroke="url(#blue)" stroke-opacity=".48" stroke-width="1.4"/>
+<text class="mono" x="58" y="63" font-size="18">AI / ML ENGINEER</text>
+<text x="53" y="139" font-size="72" font-weight="700" letter-spacing="-3">Charan Neelam</text>
+<text x="58" y="183" font-size="24">AI agents  ·  Retrieval  ·  LLM evaluation</text>
 </svg>
