@@ -1,59 +1,38 @@
 <img src="assets/profile-header.svg" width="100%" alt="Charan Neelam, AI/ML engineer working on retrieval, LangGraph agents and LLM evaluation in Python.">
 
-
-## AI/ML Engineer at Capital One | Generative AI | Agentic AI | RAG | Vertex AI | LLM Evaluation | Python
-
-I build retrieval services with Python and FastAPI and use LangGraph to coordinate tool calls. My main question is how to tell when an agent has actually solved the task.
-
-
 [Portfolio](https://charanneelam123-dot.github.io/) · [LinkedIn](https://www.linkedin.com/in/charanneelam/) · [All repositories](https://github.com/charanneelam123-dot?tab=repositories)
 
+I’m an AI/ML engineer at Capital One. I build Python services for document search and agents that use tools. In my own projects, I want to know **how to tell when a model gets the answer right.**
 
-## [RepoPilot](https://github.com/charanneelam123-dot/RepoPilot) · My flagship project
+## [RepoPilot](https://github.com/charanneelam123-dot/RepoPilot) · Can an agent fix a real Python bug?
 
-I built a Python repair agent that has to reproduce a bug before it can suggest a fix. LangGraph coordinates the investigation, Ollama proposes edits, and Docker runs pytest on both versions. I review the diff before a draft PR can open.
+**101 of 105 bugs verified (96.2%)** across 12 open-source projects in the [latest benchmark replay](https://charanneelam123-dot.github.io/RepoPilot/#final-results).
 
-I gave Qwen and Llama the faulty lines from 105 historical bugs across 17 projects. Qwen matched 2 maintainer fixes on the first run, 6 with regression tests and retries, and 9 with additional rules. The tradeoff was speed. Median response time went from 2.75 to 6.11 seconds. [Compare both models and inspect every prediction](https://charanneelam123-dot.github.io/RepoPilot/#results).
+The agent searches the repository, chooses files and writes a patch. I count a fix only when the same tests fail on the original code and pass on both the agent’s patch and the maintainer’s fix. Docker runs the tests, and a developer reviews the diff before a pull request opens.
 
-[Try a browser repair](https://charanneelam123-dot.github.io/RepoPilot/) · [Watch 25 seconds](https://charanneelam123-dot.github.io/RepoPilot/walkthrough.mp4) · [Inspect the benchmark](https://github.com/charanneelam123-dot/RepoPilot/blob/main/BENCHMARK.md)
+The first three rounds verified 80 fixes. Model retries and manual work on test environments brought that to 101. Four cases stayed in the total. Two already passed before repair, and two failed during import before the tests could run.
 
-**Work with:** Python, FastAPI, LangGraph, Google Vertex AI, tool calling, state management, validation, embeddings, vector search, metadata filtering, reranking, Kubernetes, Kafka, PySpark, MLflow
+[Watch the walkthrough](https://charanneelam123-dot.github.io/RepoPilot/walkthrough.mp4) · [Read the benchmark](https://github.com/charanneelam123-dot/RepoPilot/blob/main/BENCHMARK.md) · [Inspect the Docker run](https://github.com/charanneelam123-dot/RepoPilot/actions/runs/51064166750)
 
+[Earlier local-model experiment](https://charanneelam123-dot.github.io/RepoPilot/#results)
 
-## Searching 50,000 arXiv abstracts
+## Three experiments that changed how I build
 
+| Question | What I found |
+| --- | --- |
+| [How well does keyword search work?](https://github.com/charanneelam123-dot/genai-eval-lab/blob/main/arxiv-retrieval/REPORT.md) | Across 50,000 arXiv abstracts, BM25 put the source paper in the top 10 for **240 of 256** title queries. On my laptop, p95 latency was 6.32 ms. |
+| [Does a longer prompt improve citations?](https://github.com/charanneelam123-dot/llm-evaluation-mlops/tree/main/docs/real-model-evaluation) | Both prompts answered 35 of 40 synthetic questions correctly. Requiring a correct citation exposed the difference. The shorter prompt passed **17** cases and the longer one passed **10**. |
+| [Can a small model choose a better patch than it writes?](https://github.com/charanneelam123-dot/agentlab) | On 10 Python tasks, Llama 3.2 fixed **0** from scratch, **6** by ranking edits and **8** with search. [Try AgentLab](https://charanneelam123-dot.github.io/agentlab/) or [read the failure notes](https://github.com/charanneelam123-dot/agentlab/blob/main/FIELD_NOTES.md). |
 
-I compared 14 ways to retrieve a paper from its title. BM25 ranked the source paper in the top ten for 240 of 256 titles, with 6.32 ms p95 latency on my laptop. [Leaderboard, per-query rankings and reproduction](https://github.com/charanneelam123-dot/genai-eval-lab/blob/main/arxiv-retrieval/REPORT.md)
-
-
-## Can the model cite its answer?
-
-
-I compared two prompts on 40 synthetic cases with Llama 3.2. Both answered 35 correctly. When I also required the right citation, the baseline passed 17 cases and the longer prompt passed 10. [Inspect the 80 responses and scoring rules](https://github.com/charanneelam123-dot/llm-evaluation-mlops/tree/main/docs/real-model-evaluation)
-
-
-## Can a small model fix Python bugs?
-
-
-I gave Llama 3.2 ten broken Python functions. Writing a fix from scratch, it fixed 0 of 10. Ranking a menu of candidate edits, it fixed 6 of 10, and adding a search step brought it to 8 of 10. Every accepted patch also passes 20 extra tests the model never saw. [Try AgentLab in your browser](https://charanneelam123-dot.github.io/agentlab/) · [Code and results](https://github.com/charanneelam123-dot/agentlab)
-
-[What went wrong on five BugsInPy functions](https://github.com/charanneelam123-dot/agentlab/blob/main/FIELD_NOTES.md) · In a separate experiment, Qwen repeated the same unchanged line three times on a Git command bug. I kept every attempt so you can replay the failures alongside the upstream fixes.
-
-
-## Projects you can open
-
+## More projects
 
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/charanneelam123-dot/incident-room"><img src="assets/incident-room.jpg" width="100%" alt="Incident Room interface for investigating a simulated outage"></a><h3>Incident Room</h3><p>Follow a simulated outage from the first log entry to the operator's approval. Each finding links back to its evidence.</p><a href="https://github.com/charanneelam123-dot/incident-room">Explore the investigation</a></td>
-<td width="50%" valign="top"><a href="https://enterprise-agentic-platform-s0cj.onrender.com"><img src="assets/agentic-platform.jpg" width="100%" alt="Enterprise Agentic AI Platform demo interface"></a><h3>Agent workflow platform</h3><p>Run a LangGraph workflow, pause it for review, and see what happens when the same decision arrives twice.</p><a href="https://enterprise-agentic-platform-s0cj.onrender.com">Try the live demo</a></td>
+<td width="50%" valign="top"><a href="https://charanneelam123-dot.github.io/work/agentic-platform.html"><img src="assets/agentic-platform.jpg" width="100%" alt="Enterprise Agentic AI Platform demo interface"></a><h3>Agent workflow platform</h3><p>Run a LangGraph workflow, pause it for review, and see what happens when the same decision arrives twice.</p><a href="https://charanneelam123-dot.github.io/work/agentic-platform.html">Read the case study</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://financial-document-intelligence-o3k2.onrender.com"><img src="assets/findoc.jpg" width="100%" alt="Financial document search showing retrieved passages next to the answer"></a><h3>Financial document search</h3><p>Pick a company and year, ask a question, and check the source passage behind the answer.</p><a href="https://financial-document-intelligence-o3k2.onrender.com">Try the live demo</a></td>
-<td width="50%" valign="top"><a href="https://realtime-fraud-detection-iosi.onrender.com"><img src="assets/fraud.jpg" width="100%" alt="Fraud scoring screen for a synthetic transaction"></a><h3>Fraud scoring</h3><p>Score a synthetic payment with XGBoost trained on a time-ordered split, with the threshold picked by F2.</p><a href="https://realtime-fraud-detection-iosi.onrender.com">Try the live demo</a></td>
+<td width="50%" valign="top"><a href="https://charanneelam123-dot.github.io/work/financial-document-intelligence.html"><img src="assets/findoc.jpg" width="100%" alt="Financial document search showing retrieved passages next to the answer"></a><h3>Financial document search</h3><p>Pick a company and year, ask a question, and check the source passage behind the answer.</p><a href="https://charanneelam123-dot.github.io/work/financial-document-intelligence.html">Read the case study</a></td>
+<td width="50%" valign="top"><a href="https://charanneelam123-dot.github.io/work/fraud-detection.html"><img src="assets/fraud.jpg" width="100%" alt="Fraud scoring screen for a synthetic transaction"></a><h3>Fraud scoring</h3><p>Score a synthetic payment with XGBoost trained on a time-ordered split, with the threshold picked by F2.</p><a href="https://charanneelam123-dot.github.io/work/fraud-detection.html">Read the case study</a></td>
 </tr>
 </table>
-
-
-Also: [Agreement comparison](https://github.com/charanneelam123-dot/what-changed) · [LLM evaluation and MLOps](https://github.com/charanneelam123-dot/llm-evaluation-mlops) · [Data pipelines](https://github.com/charanneelam123-dot?tab=repositories)
-
