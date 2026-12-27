@@ -1,41 +1,29 @@
-<img src="assets/profile-header.svg" width="100%" alt="Charan Neelam, AI/ML engineer working on retrieval, LangGraph agents and LLM evaluation in Python.">
+## Hi, I'm Charan.
 
-<p align="center"><a href="https://charanneelam123-dot.github.io/"><img src="assets/portfolio.svg" width="32%" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/charanneelam/"><img src="assets/linkedin.svg" width="32%" alt="LinkedIn"></a> <a href="https://charanneelam123-dot.github.io/RepoPilot/#results"><img src="assets/results.svg" width="32%" alt="Benchmark"></a></p>
+I'm an AI/ML engineer at Capital One. I work on search and AI agents in Python. Outside work, I've been trying to figure out how much of debugging I can hand over to a model.
 
-I build search services in Python and agents that use tools. My favorite part of a project is designing the test that catches a convincing but wrong answer.
+[Portfolio](https://charanneelam123-dot.github.io/) · [LinkedIn](https://www.linkedin.com/in/charanneelam/) · Open to AI engineering roles in the US
 
-M.S. in Computer Science, University of South Dakota · Open to US roles
+### A one-line fix in Scrapy
 
-<h2 align="center">Featured projects</h2>
+Here's a patch [RepoPilot](https://github.com/charanneelam123-dot/RepoPilot) wrote for Scrapy. A missing domain was making its way into a regular expression.
 
-<p align="center"><a href="https://github.com/charanneelam123-dot/RepoPilot"><img width="49%" src="assets/card-0.svg" alt="RepoPilot · 101 of 105 repairs verified"></a> <a href="https://github.com/charanneelam123-dot/filing-graph"><img width="49%" src="assets/card-1.svg" alt="Filing Graph · 300 questions on SEC filings"></a></p>
-<p align="center"><a href="https://github.com/charanneelam123-dot/agentlab"><img width="49%" src="assets/card-2.svg" alt="AgentLab · Rank and test Python patches"></a> <a href="https://github.com/charanneelam123-dot/genai-eval-lab"><img width="49%" src="assets/card-3.svg" alt="GenAI Eval Lab · Search 50,000 arXiv abstracts"></a></p>
-<p align="center"><a href="https://github.com/charanneelam123-dot/enterprise-agentic-platform"><img width="49%" src="assets/card-4.svg" alt="Agentic Platform · Review a workflow before it acts"></a> <a href="https://github.com/charanneelam123-dot/financial-document-intelligence"><img width="49%" src="assets/card-5.svg" alt="Financial Document AI · Trace answers to source filings"></a></p>
+~~~diff
+- if url_pattern.match(domain):
++ if domain is not None and url_pattern.match(domain):
+~~~
 
-<h2 align="center">RepoPilot · Can an agent fix a real bug?</h2>
+The tricky part was getting the bug to show up. My test runner was treating a helper method as a test. Even the maintainer's fix failed. Once I separated the two, I could run the same regression on the original code, the maintainer's fix and the agent's patch. [Here's what happened](https://github.com/charanneelam123-dot/RepoPilot/blob/main/CASE_STUDY.md).
 
-[![101 of 105 verified repairs across 12 projects. Two import recoveries and two already passing originals received no credit.](assets/replay.svg)](https://charanneelam123-dot.github.io/RepoPilot/#results)
+Across 12 Python projects, the first three rounds verified 80 fixes. After model retries and changes to the test environments, **101 of 105** passed the [full replay](https://github.com/charanneelam123-dot/RepoPilot/actions/runs/51064166750).
 
-[RepoPilot](https://github.com/charanneelam123-dot/RepoPilot) finds the relevant files and writes a patch. I count a repair only when the same tests fail on the original code and pass on both the agent’s patch and the maintainer’s fix.
+[Watch the demo](https://charanneelam123-dot.github.io/RepoPilot/walkthrough.mp4) · [Explore all 105 cases](https://charanneelam123-dot.github.io/RepoPilot/#results) · [Read the four exclusions](https://github.com/charanneelam123-dot/RepoPilot/blob/main/BENCHMARK.md)
 
-The first three rounds verified 80 fixes. After model retries and manual work on the test environments, the [full replay](https://github.com/charanneelam123-dot/RepoPilot/actions/runs/51064166750) reached **96.2%**. Four cases stayed in the total. Two already passed, and two failed before the tests could run.
+### Other things I've tested
 
-<p align="center"><a href="https://charanneelam123-dot.github.io/RepoPilot/walkthrough.mp4">Watch the walkthrough</a> · <a href="https://github.com/charanneelam123-dot/RepoPilot/blob/main/CASE_STUDY.md">Inspect one fix</a> · <a href="https://github.com/charanneelam123-dot/RepoPilot/blob/main/BENCHMARK.md">Read the report</a> · <a href="https://charanneelam123-dot.github.io/RepoPilot/desk.html#results">Compare the earlier models</a></p>
-
-<h2 align="center">Tools I use</h2>
-
-<img width="100%" src="assets/tools.svg" alt="Python, FastAPI, LangGraph, MCP, Vertex AI, Docker, Kubernetes, Kafka, PySpark, pytest and MLflow">
-
-<details>
-<summary><strong>Three experiments and what I learned</strong></summary>
-
-| Question | What I found |
-| --- | --- |
-| [How well does keyword search work?](https://github.com/charanneelam123-dot/genai-eval-lab/blob/main/arxiv-retrieval/REPORT.md) | Across 50,000 arXiv abstracts, BM25 put the source paper in the top 10 for **240 of 256** title queries. On my laptop, p95 latency was 6.32 ms. |
-| [Does a longer prompt improve citations?](https://github.com/charanneelam123-dot/llm-evaluation-mlops/tree/main/docs/real-model-evaluation) | Both prompts answered 35 of 40 synthetic questions correctly. Requiring a correct citation exposed the difference. The shorter prompt passed **17** cases and the longer one passed **10**. |
-| [Can a small model choose a better patch than it writes?](https://github.com/charanneelam123-dot/agentlab) | On 10 Python tasks, Llama 3.2 fixed **0** from scratch, **6** by ranking edits and **8** with search. [Try AgentLab](https://charanneelam123-dot.github.io/agentlab/) or [read the failure notes](https://github.com/charanneelam123-dot/agentlab/blob/main/FIELD_NOTES.md). |
-
-</details>
+- [Filing Graph](https://github.com/charanneelam123-dot/filing-graph/blob/main/REPORT.md) · Graph search beat vector search by 32 points on shared risks in SEC filings. The answer key used the same vocabulary as the graph, which gave it an advantage.
+- [AgentLab](https://github.com/charanneelam123-dot/agentlab) · A small model fixed none of ten bugs from scratch. Given a choice of edits, it picked six working fixes. [Try it](https://charanneelam123-dot.github.io/agentlab/).
+- [GenAI Eval Lab](https://github.com/charanneelam123-dot/genai-eval-lab/blob/main/arxiv-retrieval/REPORT.md) · I compared 14 ways to search 50,000 research abstracts. Plain BM25 put the right paper in the top ten for 240 of 256 title searches.
 
 <details>
 <summary><strong>More project screenshots and case studies</strong></summary>
