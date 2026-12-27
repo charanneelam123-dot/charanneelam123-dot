@@ -35,6 +35,16 @@
 
 <img src="assets/divider.svg" width="100%" alt="">
 
+<h2 align="center">Engineering Notes</h2>
+
+**[Why four green results stayed out of my repair score](https://github.com/charanneelam123-dot/RepoPilot/blob/main/EVIDENCE.md)**<br>
+Two original versions already passed. Two more failed before pytest could collect a test. [Check all 105 records locally](https://github.com/charanneelam123-dot/RepoPilot#check-the-results-without-docker).
+
+**[Why I scored citations separately from answers](https://github.com/charanneelam123-dot/filing-graph/blob/main/CITATIONS.md)**<br>
+Vector retrieval picked the correct companies 80 times. Only 68 answers included the evidence I needed.
+
+<img src="assets/divider.svg" width="100%" alt="">
+
 <h2 align="center">Featured Projects</h2>
 
 | Project | What you can try | Stack |
