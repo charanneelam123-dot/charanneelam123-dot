@@ -1,0 +1,37 @@
+name: profile asset checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate README images and SVG markup
+        run: |
+          python - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          from xml.etree import ElementTree
+          from urllib.parse import urlsplit
+
+          class Images(HTMLParser):
+              count = 0
+              def handle_starttag(self, tag, attrs):
+                  if tag != "img":
+                      return
+                  src = dict(attrs)["src"]
+                  assert src.strip(), "Empty image source"
+                  if not urlsplit(src).scheme:
+                      path = Path(urlsplit(src).path)
+                      assert path.is_file() and path.stat().st_size, src
+                      self.count += 1
+
+          images = Images()
+          images.feed(Path("README.md").read_text())
+          assert images.count, "Expected local profile images"
+          for svg in Path("assets").rglob("*.svg"):
+              assert ElementTree.parse(svg).getroot().tag.endswith("}svg"), svg
+          print(f"Validated {images.count} local image references and SVG assets")
+          PY
